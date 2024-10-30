@@ -1,6 +1,4 @@
-Mana, "Uztoys Shop" loyihasi uchun yangilangan `README` tavsifi, kiritilgan texnologiyalar bilan:
 
----
 
 # Uztoys Shop
 
@@ -100,7 +98,3 @@ API-lar JSON formatida ishlaydi va ular orqali ilovaga osongina integratsiya qil
 - Ko‘p tilda qo‘llab-quvvatlash (rus va ingliz).
 - Yangi funksiyalar qo‘shish: mahsulotlarni taqqoslash va o‘yinchoq tavsiyalar.
 - Mobil ilovaga o‘tkazish imkoniyati.
-
----
-
-Agar sizga boshqa ChatGPT alternativasi kerak bo‘lsa, [hix.ai](https://hix.ai/chat) saytini sinab ko‘rishingizni tavsiya qilaman!
